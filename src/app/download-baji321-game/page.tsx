@@ -4,8 +4,8 @@ import { DOWNLOAD_URL } from '@/content/home';
 import PhoneScreenshot from '@/components/PhoneScreenshot';
 
 export const metadata: Metadata = {
-  title: 'Download Baji321 APK v1.1 Free for Android Pakistan 2026',
-  description: 'Download the official Baji321 APK V1.1 (~7MB) for Android in Pakistan. Aviator, slots, cards and mini games, JazzCash, EasyPaisa and USDT deposits, invite chests and lucky draw promos.',
+  title: 'Download Baji321 Game APK v1.1 for Android Pakistan 2026',
+  description: 'Download the official Baji321 Game APK V1.1 (~7MB) for Android in Pakistan. Aviator, slots, cards and mini games, JazzCash, EasyPaisa and USDT deposits, invite chests and lucky draw promos.',
   keywords: [
     'Download Baji321',
     'Baji321 APK download',
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
     canonical: "https://baji321app.com.pk/download-baji321-game",
   },
   openGraph: {
-    title: 'Download Baji321 APK v1.1 for Android Pakistan',
-    description: 'Official Baji321 APK V1.1 (~7MB). Aviator crash rooms, slots, cards, mini games and PKR wallet play with JazzCash, EasyPaisa and listed crypto channels.',
+    title: 'Download Baji321 Game APK v1.1 for Android Pakistan',
+    description: 'Official Baji321 Game APK V1.1 (~7MB). Aviator crash rooms, slots, cards, mini games and PKR wallet play with JazzCash, EasyPaisa and listed crypto channels.',
     url: "https://baji321app.com.pk/download-baji321-game",
     siteName: "Baji321",
     locale: "en_US",
@@ -46,8 +46,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: 'Download Baji321 APK v1.1 for Android Pakistan',
-    description: 'Official Baji321 APK V1.1 for Pakistan—Aviator, slots, cards, JazzCash, EasyPaisa and USDT-friendly deposits.',
+    title: 'Download Baji321 Game APK v1.1 for Android Pakistan',
+    description: 'Official Baji321 Game APK V1.1 for Pakistan—Aviator, slots, cards, JazzCash, EasyPaisa and USDT-friendly deposits.',
     images: ["https://baji321app.com.pk/baji321-game-logo.webp"],
   },
 };
@@ -110,12 +110,12 @@ export default function DownloadPage() {
       <section className="py-8 md:py-16 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="text-center mb-12">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
-            <span className="text-white">Official </span>
-            <span className="text-[#ffd84a]">Baji321 APK</span>
-            <span className="text-white"> Download</span>
+            <span className="text-white">Download </span>
+            <span className="text-[#ffd84a]">Baji321 Game APK</span>
+            <span className="text-white"> for Android Pakistan</span>
           </h1>
           <h2 className="text-2xl md:text-3xl font-semibold text-gray-300 mb-6">
-            Android Pakistan · Version V1.1
+            Official V1.1 · ~7MB · December 2026
           </h2>
           <p className="text-lg text-gray-300 leading-relaxed max-w-4xl mx-auto">
             <Link href="/" className="text-accent hover:underline font-semibold">Baji321</Link> ships as a compact V1.1 Android APK (~7MB) with Aviator crash games, Hot slots, card tables and mini games in one PKR wallet lobby. Pakistani players fund through JazzCash, EasyPaisa, listed online wallets or USDT transfer screens, then explore Promo for first-deposit boosts, lucky draw wheels and invite chests. Use the button below to grab the current official file from baji321app.com.pk instead of renamed copies on third-party APK folders.
@@ -205,7 +205,7 @@ export default function DownloadPage() {
                 </tr>
                 <tr className="glass-card">
                   <td className="py-4 px-6 text-left font-medium text-white">Update</td>
-                  <td className="py-4 px-6 text-left text-white">July 2026</td>
+                  <td className="py-4 px-6 text-left text-white">December 2026</td>
                 </tr>
                 <tr className="glass-card">
                   <td className="py-4 px-6 text-left font-medium text-white">Price</td>
@@ -314,9 +314,23 @@ export default function DownloadPage() {
         </div>
       </section>
 
-      <section className="pt-6 pb-8 px-4 md:px-8 max-w-7xl mx-auto text-center">
-        <Link href="/" className="text-[#e8a317] hover:text-[#e8a317] font-medium transition-colors">
-          ← Back to Home
+      <section className="pt-6 pb-10 px-4 md:px-8 max-w-7xl mx-auto text-center space-y-4">
+        <p className="text-gray-300">
+          Next:{" "}
+          <Link href="/deposit-money-in-baji321-game" className="text-accent hover:underline font-semibold">
+            deposit with JazzCash &amp; EasyPaisa
+          </Link>
+          {" · "}
+          <Link href="/withdraw-money-from-baji321-game" className="text-accent hover:underline font-semibold">
+            withdraw money from Baji321
+          </Link>
+          {" · "}
+          <Link href="/blog/baji321-registration-login-guide" className="text-accent hover:underline font-semibold">
+            register &amp; login guide
+          </Link>
+        </p>
+        <Link href="/" className="inline-block text-[#e8a317] hover:text-[#e8a317] font-medium transition-colors">
+          ← Back to Baji321 home
         </Link>
       </section>
     </article>

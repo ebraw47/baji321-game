@@ -111,7 +111,7 @@ export const BONUSES = [
 ] as const;
 
 export const DOWNLOAD_STEPS = [
-  "Open baji321app.com.pk on your Android browser and tap Download Now.",
+  "Open baji321app.com.pk or the download guide, then tap Download Now for the V1.1 APK.",
   "Wait until the Baji321 Game APK finishes saving to your phone.",
   "Allow installs from this source in Android settings if your phone asks.",
   "Open the APK file and confirm Install.",

@@ -252,8 +252,7 @@ export default function Home() {
                 <span className="brand-wordmark__digits">321</span>
               </h1>
               <p className="text-2xl md:text-3xl lg:text-4xl font-semibold leading-snug text-white">
-                Download the Android APK for Aviator, slots &amp; cash play in
-                Pakistan
+                Baji321 Game APK for Aviator, slots &amp; cash play in Pakistan
               </p>
             </div>
 
@@ -475,16 +474,23 @@ export default function Home() {
             </p>
             <ol className="list-decimal pl-5 space-y-3 text-gray-300">
               <li>
-                Download the APK from{" "}
+                Follow the{" "}
+                <Link
+                  href="/download-baji321-game"
+                  className="text-accent hover:underline font-semibold"
+                >
+                  Baji321 APK download guide
+                </Link>{" "}
+                or tap{" "}
                 <a
                   href={DOWNLOAD_URL}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-accent hover:underline font-semibold"
                 >
-                  the official download button
+                  Download Now
                 </a>{" "}
-                on this site.
+                for the current V1.1 file.
               </li>
               <li>Install the file after allowing the required Android source permission.</li>
               <li>Register with your mobile number and verify the OTP.</li>
@@ -597,13 +603,27 @@ export default function Home() {
           <div className="flex justify-center">
             <DownloadButton />
           </div>
-          <p className="text-gray-300 mt-6">
-            Need a longer walkthrough? Visit the{" "}
+          <p className="text-gray-300 mt-6 text-center">
+            Full install walkthrough:{" "}
             <Link
               href="/download-baji321-game"
-              className="text-accent hover:underline"
+              className="text-accent hover:underline font-semibold"
             >
-              dedicated download page
+              Download Baji321 APK for Android Pakistan
+            </Link>
+            . After install, use the{" "}
+            <Link
+              href="/deposit-money-in-baji321-game"
+              className="text-accent hover:underline font-semibold"
+            >
+              deposit guide
+            </Link>{" "}
+            and{" "}
+            <Link
+              href="/withdraw-money-from-baji321-game"
+              className="text-accent hover:underline font-semibold"
+            >
+              withdraw guide
             </Link>
             .
           </p>
