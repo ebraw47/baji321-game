@@ -1,4 +1,4 @@
-export const DOWNLOAD_URL = "https://ka777.cool/?dl=3aq5mf";
+export const DOWNLOAD_URL = "https://baji321.club/?dl=dsgzbk";
 
 export const SITE_NAME = "Baji321";
 export const SITE_DOMAIN = "baji321app.com.pk";
