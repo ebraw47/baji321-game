@@ -8,13 +8,6 @@ const nextConfig: NextConfig = {
     formats: ["image/webp"],
     qualities: [75, 80, 85, 90, 100],
   },
-  // Encoded junk paths GSC reported as 404s (proxy also catches decoded /& and /$).
-  async redirects() {
-    return [
-      { source: "/%26", destination: "/", permanent: true },
-      { source: "/%24", destination: "/", permanent: true },
-    ];
-  },
   async headers() {
     return [
       {
