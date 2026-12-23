@@ -247,13 +247,13 @@ export default function Home() {
         <div className="md:flex md:items-center md:justify-between md:space-x-12 lg:space-x-16">
           <div className="md:w-[48%] space-y-6">
             <div className="space-y-4">
-              <h1 className="brand-wordmark" aria-label="BAJI321">
+              <p className="brand-wordmark" aria-hidden="true">
                 <span className="brand-wordmark__name">BAJI</span>
                 <span className="brand-wordmark__digits">321</span>
-              </h1>
-              <p className="text-2xl md:text-3xl lg:text-4xl font-semibold leading-snug text-white">
-                Baji321 Game APK for Aviator, slots &amp; cash play in Pakistan
               </p>
+              <h1 className="text-2xl md:text-3xl lg:text-4xl font-semibold leading-snug text-white">
+                Baji321 Game APK Download Pakistan 2026
+              </h1>
             </div>
 
             <p
@@ -714,12 +714,20 @@ export default function Home() {
             </div>
           </div>
           <p className="text-gray-300 mt-6">
-            For a deeper account walkthrough, read the{" "}
+            Follow the dedicated{" "}
+            <Link href="/baji321-register" className="text-accent hover:underline">
+              Baji321 register guide
+            </Link>{" "}
+            or{" "}
+            <Link href="/baji321-login" className="text-accent hover:underline">
+              Baji321 login guide
+            </Link>
+            . For OTP and password troubleshooting, read the{" "}
             <Link
               href="/blog/baji321-registration-login-guide"
               className="text-accent hover:underline"
             >
-              registration and login guide
+              account security notes
             </Link>
             .
           </p>
@@ -960,11 +968,13 @@ export default function Home() {
               </Link>
             </li>
             <li>
-              <Link
-                href="/blog/baji321-registration-login-guide"
-                className="text-accent hover:underline"
-              >
-                Registration and login for Pakistani numbers
+              <Link href="/baji321-register" className="text-accent hover:underline">
+                Register a Baji321 account with a Pakistani number
+              </Link>
+            </li>
+            <li>
+              <Link href="/baji321-login" className="text-accent hover:underline">
+                Login to Baji321 and recover access
               </Link>
             </li>
             <li>

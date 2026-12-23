@@ -325,8 +325,12 @@ export default function DownloadPage() {
             withdraw money from Baji321
           </Link>
           {" · "}
-          <Link href="/blog/baji321-registration-login-guide" className="text-accent hover:underline font-semibold">
-            register &amp; login guide
+          <Link href="/baji321-register" className="text-accent hover:underline font-semibold">
+            register a Baji321 account
+          </Link>
+          {" · "}
+          <Link href="/baji321-login" className="text-accent hover:underline font-semibold">
+            login to Baji321
           </Link>
         </p>
         <Link href="/" className="inline-block text-[#e8a317] hover:text-[#e8a317] font-medium transition-colors">

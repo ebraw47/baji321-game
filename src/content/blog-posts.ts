@@ -32,11 +32,13 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Account Guide",
     readTime: "8 min read",
     published: "2026-12-12",
-    modified: "2026-12-12",
+    modified: "2026-12-23",
     summary:
       "A practical account setup guide covering phone registration, login, signup rewards, password security, OTP checks, and common mistakes on Baji321.",
     internalLinks: [
       { phrase: "main download page", href: "/download-baji321-game" },
+      { phrase: "Baji321 register page", href: "/baji321-register" },
+      { phrase: "Baji321 login page", href: "/baji321-login" },
       { phrase: "withdrawal review", href: "/withdraw-money-from-baji321-game" },
       { phrase: "wallet features", href: "/deposit-money-in-baji321-game" },
       {
@@ -61,7 +63,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "How to register a Baji321 account",
         paragraphs: [
-          "Open Baji321 and choose Register on the account popup. Enter your number with the correct Pakistan country code and create a strong password. If an invitation code is optional, enter one only when it belongs to a person you know; do not accept unknown codes that promise guaranteed rewards.",
+          "Open Baji321 and choose Register on the account popup. Follow the Baji321 register page for the same steps with screenshots. Enter your number with the correct Pakistan country code and create a strong password. If an invitation code is optional, enter one only when it belongs to a person you know; do not accept unknown codes that promise guaranteed rewards.",
           "Complete any OTP or on-screen verification before it expires. Read every field once more before submitting. A wrong digit in the phone number can prevent recovery later even if the initial screen appears to continue. After success, review any registration reward popup before closing it.",
         ],
         bullets: [
@@ -75,7 +77,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "How to log in safely",
         paragraphs: [
-          "Return to the Login popup and use the same phone number and password entered during registration. Avoid saving the password on a shared phone. If the app offers security or device controls, review unknown sessions and remove devices you no longer use.",
+          "Return to the Login popup and use the same phone number and password entered during registration. The Baji321 login page covers the same recovery checks. Avoid saving the password on a shared phone. If the app offers security or device controls, review unknown sessions and remove devices you no longer use.",
           "A legitimate support agent should not ask for your password, one-time code, or withdrawal password. Treat any message requesting an OTP as suspicious, even when the sender uses the Baji321 name or logo.",
         ],
       },
@@ -115,15 +117,16 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Download Guide",
     readTime: "7 min read",
     published: "2026-12-12",
-    modified: "2026-12-12",
+    modified: "2026-12-23",
     summary:
       "A clear Android install walkthrough covering trusted download, unknown-source permission, first launch, updates, and how to avoid fake Baji321 files.",
     internalLinks: [
       { phrase: "download Baji321 Game", href: "/download-baji321-game" },
       {
         phrase: "create your account",
-        href: "/blog/baji321-registration-login-guide",
+        href: "/baji321-register",
       },
+      { phrase: "Baji321 login page", href: "/baji321-login" },
       { phrase: "PC emulator option", href: "/baji321-game-for-pc" },
       { phrase: "safety checks", href: "/blog/is-baji321-safe-pakistan" },
     ],
@@ -165,7 +168,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "First launch and updates",
         paragraphs: [
-          "On first launch, create your account or log in, then explore Home, Promo, Invite, Deposit and Profile. Grant only permissions the app needs for normal play and messaging. If the lobby fails to load, switch networks and confirm you installed the latest package.",
+          "On first launch, create your account or log in, then explore Home, Promo, Invite, Deposit and Profile. Returning players can follow the Baji321 login page after install. Grant only permissions the app needs for normal play and messaging. If the lobby fails to load, switch networks and confirm you installed the latest package.",
           "When a newer version appears, download from the same trusted source and install over the existing app when Android allows it. If the update fails, uninstall only after you have saved account recovery details, then reinstall from the same path.",
         ],
       },
@@ -190,7 +193,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Bonus Guide",
     readTime: "8 min read",
     published: "2026-12-12",
-    modified: "2026-12-12",
+    modified: "2026-12-23",
     summary:
       "An original guide to evaluating first-deposit extras, promo wheels, VIP progress, invitation chests, and withdrawal conditions on Baji321.",
     internalLinks: [
@@ -201,7 +204,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         phrase: "new person registers",
-        href: "/blog/baji321-registration-login-guide",
+        href: "/baji321-register",
       },
       {
         phrase: "real-money gaming risk",
@@ -280,14 +283,14 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Safety Guide",
     readTime: "9 min read",
     published: "2026-12-12",
-    modified: "2026-12-12",
+    modified: "2026-12-23",
     summary:
       "A balanced risk guide that helps Pakistani users verify the APK, protect accounts and payments, spot warning signs, and play responsibly on Baji321.",
     internalLinks: [
       { phrase: "download location matters", href: "/download-baji321-game" },
       {
         phrase: "unique password",
-        href: "/blog/baji321-registration-login-guide",
+        href: "/baji321-login",
       },
       { phrase: "deposit details", href: "/deposit-money-in-baji321-game" },
       {

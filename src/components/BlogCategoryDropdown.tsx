@@ -8,7 +8,8 @@ const BlogCategoryDropdown = () => {
   
   const categories = [
     { name: 'Download & Install', href: '/blog/baji321-apk-download-install-guide' },
-    { name: 'Account & Login', href: '/blog/baji321-registration-login-guide' },
+    { name: 'Register', href: '/baji321-register' },
+    { name: 'Login', href: '/baji321-login' },
     { name: 'Bonuses & VIP', href: '/blog/baji321-bonuses-vip-referral-guide' },
     { name: 'Safety', href: '/blog/is-baji321-safe-pakistan' },
   ];

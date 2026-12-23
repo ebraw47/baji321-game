@@ -8,12 +8,11 @@ import MobileNavigation from './MobileNavigation';
 const navLinks = [
   { href: '/', label: 'Home' },
   { href: '/download-baji321-game', label: 'Download' },
+  { href: '/baji321-register', label: 'Register' },
+  { href: '/baji321-login', label: 'Login' },
   { href: '/deposit-money-in-baji321-game', label: 'Deposit' },
   { href: '/withdraw-money-from-baji321-game', label: 'Withdraw' },
-  { href: '/baji321-game-for-pc', label: 'PC Version' },
-  { href: '/about-us', label: 'About Us' },
   { href: '/blog', label: 'Blog' },
-  { href: '/contact-us', label: 'Contact Us' },
 ];
 
 export default function Header() {
@@ -42,7 +41,7 @@ export default function Header() {
         </Link>
 
         {/* Desktop Navigation */}
-        <nav className="hidden md:flex space-x-8">
+        <nav className="hidden lg:flex space-x-5 text-sm xl:text-base xl:space-x-6">
           {navLinks.map(({ href, label }) => (
             <Link
               key={href}
@@ -64,7 +63,9 @@ export default function Header() {
         </nav>
 
         {/* Mobile Navigation */}
-        <MobileNavigation />
+        <div className="lg:hidden">
+          <MobileNavigation />
+        </div>
       </div>
     </header>
   );

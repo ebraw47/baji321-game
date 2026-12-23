@@ -36,6 +36,16 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/baji321-register" className="text-gray-300 hover:text-accent transition-colors">
+                  Register
+                </Link>
+              </li>
+              <li>
+                <Link href="/baji321-login" className="text-gray-300 hover:text-accent transition-colors">
+                  Login
+                </Link>
+              </li>
+              <li>
                 <Link href="/baji321-game-for-pc" className="text-gray-300 hover:text-accent transition-colors">
                   PC Version
                 </Link>
@@ -78,8 +88,13 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/blog/baji321-registration-login-guide" className="text-gray-300 hover:text-accent transition-colors">
-                  Account & Login
+                <Link href="/baji321-register" className="text-gray-300 hover:text-accent transition-colors">
+                  Register Guide
+                </Link>
+              </li>
+              <li>
+                <Link href="/baji321-login" className="text-gray-300 hover:text-accent transition-colors">
+                  Login Guide
                 </Link>
               </li>
               <li>

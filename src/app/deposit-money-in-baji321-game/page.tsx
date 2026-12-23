@@ -5,11 +5,21 @@ import { DOWNLOAD_URL } from '@/content/home';
 import PhoneScreenshot from '@/components/PhoneScreenshot';
 
 export const metadata: Metadata = {
-  title: 'Deposit in Baji321 | JazzCash, EasyPaisa, Online Wallet & USDT',
-  description: 'Fund your Baji321 wallet with JazzCash, EasyPaisa, online wallet channels or USDT/crypto transfer screens. Step-by-step Pakistan deposit guide with promo checks.',
+  title: 'Deposit Money in Baji321 with JazzCash & EasyPaisa',
+  description: 'Deposit money in Baji321 with JazzCash, EasyPaisa, online wallet channels or USDT/crypto transfer screens. Step-by-step Pakistan deposit guide with promo checks.',
   keywords: 'deposit money Baji321, JazzCash Baji321, EasyPaisa Baji321, USDT deposit Baji321, crypto transfer Baji321, online wallet deposit',
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+    },
+  },
   openGraph: {
-    title: 'Deposit in Baji321 | JazzCash, EasyPaisa, Online Wallet & USDT',
+    title: 'Deposit Money in Baji321 with JazzCash & EasyPaisa',
     description: 'Fund your Baji321 wallet with JazzCash, EasyPaisa, online wallet methods or USDT/crypto transfer in Pakistan.',
     url: 'https://baji321app.com.pk/deposit-money-in-baji321-game',
     siteName: 'Baji321',
@@ -41,7 +51,7 @@ export default function DepositMoneyPage() {
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
             <h1 className="text-3xl md:text-5xl font-bold text-white mb-6">
-              Top Up Your Baji321 Wallet in Pakistan
+              Deposit Money in Baji321 with JazzCash &amp; EasyPaisa
             </h1>
             <p className="text-lg md:text-xl text-gray-300 mb-8">
               JazzCash, EasyPaisa, online wallet rails and USDT/crypto transfer flows explained step by step
@@ -72,7 +82,7 @@ export default function DepositMoneyPage() {
           <div className="max-w-4xl mx-auto">
             <div className="bg-secondary rounded-2xl shadow-xl p-8 md:p-12">
               <p className="text-lg text-gray-300 leading-relaxed mb-6">
-                <Link href="/" className="text-accent hover:underline font-semibold">Baji321</Link> uses a real PKR wallet, so Aviator, slots, cards and mini games need a funded balance before you bet. If the app is not installed yet, use the <Link href="/download-baji321-game" className="text-accent hover:underline font-semibold">Baji321 APK download guide</Link> or <a href={DOWNLOAD_URL} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">Download Now</a>, then open Deposit from the bottom bar or wallet area. Most Pakistani accounts see JazzCash and EasyPaisa first; others list scan-with-wallet or online wallet tiles when standard rails are busy.
+                <Link href="/" className="text-accent hover:underline font-semibold">Baji321</Link> uses a real PKR wallet, so Aviator, slots, cards and mini games need a funded balance before you bet. If the app is not installed yet, use the <Link href="/download-baji321-game" className="text-accent hover:underline font-semibold">Baji321 APK download guide</Link> or <a href={DOWNLOAD_URL} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">Download Now</a>, then <Link href="/baji321-register" className="text-accent hover:underline font-semibold">register a Baji321 account</Link> or <Link href="/baji321-login" className="text-accent hover:underline font-semibold">login to Baji321</Link> before you open Deposit from the bottom bar or wallet area. Most Pakistani accounts see JazzCash and EasyPaisa first; others list scan-with-wallet or online wallet tiles when standard rails are busy.
               </p>
               <p className="text-lg text-gray-300 leading-relaxed">
                 Crypto-minded players can switch to USDT transfer screens that show network choice, amount and copy-paste address fields—complete the transfer only after you verify the address on-screen. Deposits usually refresh within minutes when payer details match. Check Promo before you recharge for first-deposit extras, lucky draw entries and deposit promotion lists. When you cash out, follow our <Link href="/withdraw-money-from-baji321-game" className="text-accent hover:underline font-semibold">withdraw money from Baji321</Link> guide, including withdrawal password and receiving-account steps.

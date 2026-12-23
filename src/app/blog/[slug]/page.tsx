@@ -221,7 +221,15 @@ export default async function BlogPostPage({ params }: Props) {
             </h1>
             <p className="mb-5 text-lg leading-8 text-gray-300">{post.summary}</p>
             <div className="flex flex-wrap gap-3 text-sm text-gray-400">
-              <time dateTime={post.published}>Published July 19, 2026</time>
+              <time dateTime={post.published}>
+                Published{" "}
+                {new Date(`${post.published}T00:00:00Z`).toLocaleDateString("en-US", {
+                  month: "long",
+                  day: "numeric",
+                  year: "numeric",
+                  timeZone: "UTC",
+                })}
+              </time>
               <span aria-hidden="true">•</span>
               <span>{post.readTime}</span>
               <span aria-hidden="true">•</span>

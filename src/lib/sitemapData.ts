@@ -2,7 +2,7 @@ import { BLOG_POSTS } from "@/content/blog-posts";
 import { SCREENSHOT_LIBRARY } from "@/content/screenshots";
 
 export const SITE_URL = "https://baji321app.com.pk";
-export const SITEMAP_LASTMOD = "2026-12-12";
+export const SITEMAP_LASTMOD = "2026-12-23";
 const LAST_MODIFIED = SITEMAP_LASTMOD;
 
 function shotImages(
@@ -50,6 +50,20 @@ const corePages: SitemapPage[] = [
     changeFrequency: "weekly",
     priority: 0.9,
     images: shotImages("home-lobby", "login", "register", "support"),
+  },
+  {
+    path: "/baji321-register",
+    lastModified: LAST_MODIFIED,
+    changeFrequency: "weekly",
+    priority: 0.9,
+    images: shotImages("register", "registration-success", "login"),
+  },
+  {
+    path: "/baji321-login",
+    lastModified: LAST_MODIFIED,
+    changeFrequency: "weekly",
+    priority: 0.9,
+    images: shotImages("login", "home-lobby", "support"),
   },
   {
     path: "/deposit-money-in-baji321-game",

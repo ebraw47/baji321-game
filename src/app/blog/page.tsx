@@ -5,7 +5,7 @@ import { BLOG_POSTS } from "@/content/blog-posts";
 export const metadata: Metadata = {
   title: "Baji321 Blog: Pakistan Account, Payment & Safety Guides",
   description:
-    "Read three original Baji321 guides covering registration and login, bonuses and VIP levels, referral rewards, and safety checks for Pakistan.",
+    "Read original Baji321 guides covering registration and login, APK install, bonuses and VIP levels, referral rewards, and safety checks for Pakistan.",
   keywords: [
     "Baji321 blog",
     "Baji321 registration",
@@ -70,10 +70,10 @@ export default function BlogPage() {
           Baji321 Blog
         </h1>
         <p className="max-w-3xl text-lg leading-8 text-gray-300">
-          Three focused guides answer the questions Pakistani users search most:
-          account setup, promotional rules, referral rewards, and safety.
-          Every article was written specifically for Baji321 from current search
-          intent and product checks.
+          Four focused guides answer the questions Pakistani users search most:
+          account setup, APK install, promotional rules, referral rewards, and
+          safety. Every article was written specifically for Baji321 from current
+          search intent and product checks.
         </p>
       </header>
 
@@ -102,7 +102,14 @@ export default function BlogPage() {
             </h2>
             <p className="mb-5 leading-7 text-gray-300">{post.summary}</p>
             <div className="mb-5 flex flex-wrap gap-2 text-sm text-gray-400">
-              <time dateTime={post.published}>July 19, 2026</time>
+              <time dateTime={post.published}>
+                {new Date(`${post.published}T00:00:00Z`).toLocaleDateString("en-US", {
+                  month: "long",
+                  day: "numeric",
+                  year: "numeric",
+                  timeZone: "UTC",
+                })}
+              </time>
               <span aria-hidden="true">•</span>
               <span>{post.readTime}</span>
             </div>

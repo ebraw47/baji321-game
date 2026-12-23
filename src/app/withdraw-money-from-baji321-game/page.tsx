@@ -5,11 +5,21 @@ import { DOWNLOAD_URL } from '@/content/home';
 import PhoneScreenshot from '@/components/PhoneScreenshot';
 
 export const metadata: Metadata = {
-  title: 'Withdraw from Baji321 | Password, Receiving Accounts & Crypto',
-  description: 'Cash out PKR from Baji321 with withdrawal password, JazzCash, EasyPaisa or bank receiving accounts, plus convert-to-crypto where shown. Pakistan withdrawal guide.',
+  title: 'Withdraw Money from Baji321 to JazzCash or EasyPaisa',
+  description: 'Withdraw money from Baji321 with a withdrawal password, JazzCash, EasyPaisa or bank receiving accounts, plus convert-to-crypto where shown. Pakistan withdrawal guide.',
   keywords: 'withdraw Baji321, withdrawal password Baji321, receiving account Baji321, convert to crypto Baji321, JazzCash withdrawal, EasyPaisa cash out',
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+    },
+  },
   openGraph: {
-    title: 'Cash Out from Baji321 via JazzCash & EasyPaisa',
+    title: 'Withdraw Money from Baji321 to JazzCash or EasyPaisa',
     description: 'Step-by-step guide to withdraw PKR from Baji321 using JazzCash, EasyPaisa and bank binding.',
     url: 'https://baji321app.com.pk/withdraw-money-from-baji321-game',
     siteName: 'Baji321',
@@ -41,7 +51,7 @@ export default function WithdrawMoneyPage() {
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
             <h1 className="text-3xl md:text-5xl font-bold text-white mb-6">
-              Cash Out Your Baji321 Balance in Pakistan
+              Withdraw Money from Baji321 to JazzCash or EasyPaisa
             </h1>
             <p className="text-lg md:text-xl text-gray-300 mb-8">
               Withdrawal password, receiving accounts, JazzCash, EasyPaisa, bank binding and convert-to-crypto options
@@ -72,7 +82,7 @@ export default function WithdrawMoneyPage() {
           <div className="max-w-4xl mx-auto">
             <div className="bg-secondary rounded-2xl shadow-xl p-8 md:p-12">
               <p className="text-lg text-gray-300 leading-relaxed mb-6">
-                <Link href="/" className="text-accent hover:underline font-semibold">Baji321</Link> keeps Aviator, slots and card winnings inside the same PKR wallet you use for deposits. Before your first payout, set a withdrawal password and bind receiving accounts for JazzCash, EasyPaisa or bank cards under Wallet → Withdrawal. Some builds also offer convert-to-crypto when you prefer USDT-style rails instead of local wallets. If the app is not installed, follow the <Link href="/download-baji321-game" className="text-accent hover:underline font-semibold">Baji321 APK download guide</Link> or <a href={DOWNLOAD_URL} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">Download Now</a>, then finish registration first.
+                <Link href="/" className="text-accent hover:underline font-semibold">Baji321</Link> keeps Aviator, slots and card winnings inside the same PKR wallet you use for deposits. Before your first payout, set a withdrawal password and bind receiving accounts for JazzCash, EasyPaisa or bank cards under Wallet → Withdrawal. Some builds also offer convert-to-crypto when you prefer USDT-style rails instead of local wallets. If the app is not installed, follow the <Link href="/download-baji321-game" className="text-accent hover:underline font-semibold">Baji321 APK download guide</Link> or <a href={DOWNLOAD_URL} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">Download Now</a>, then <Link href="/baji321-register" className="text-accent hover:underline font-semibold">register a Baji321 account</Link> and <Link href="/baji321-login" className="text-accent hover:underline font-semibold">login to Baji321</Link> before the first payout.
               </p>
               <p className="text-lg text-gray-300 leading-relaxed">
                 Promo or invite chest balances may need turnover before they become withdrawable—read on-screen locks before you submit a large request. Many players run a small test cash-out after binding accounts. Empty wallet? See <Link href="/deposit-money-in-baji321-game" className="text-accent hover:underline font-semibold">deposit money in Baji321</Link> for JazzCash, EasyPaisa, online wallet and USDT top-up steps.
