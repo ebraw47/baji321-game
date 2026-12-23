@@ -5,9 +5,9 @@ export const SITE_DOMAIN = "baji321app.com.pk";
 export const SITE_URL = "https://baji321app.com.pk";
 
 export const HOME_META = {
-  title: "Baji321 Game APK Download Pakistan 2026 | Official Guide",
+  title: "Baji321 Game APK Download Pakistan 2026 | Independent Guide",
   description:
-    "Download Baji321 Game APK for Android in Pakistan. Play Aviator, slots, cards and mini games, deposit with JazzCash, EasyPaisa or USDT, claim bonuses, and withdraw real cash. Official Baji321app.com.pk guide.",
+    "Download Baji321 Game APK for Android in Pakistan. Play Aviator, slots, cards and mini games, deposit with JazzCash, EasyPaisa or USDT, claim bonuses, and withdraw real cash. Independent Baji321app.com.pk guide.",
 };
 
 export const APK_DETAILS = [
@@ -18,8 +18,6 @@ export const APK_DETAILS = [
   { label: "Latest Version", value: "V1.1" },
   { label: "Required OS", value: "Android 6.0+" },
   { label: "Update", value: "December 2026" },
-  { label: "Downloads", value: "400k+" },
-  { label: "Rating Count", value: "150000+" },
   { label: "Language", value: "English, Urdu" },
   { label: "Price", value: "Free (0 PKR)" },
 ] as const;
@@ -188,7 +186,7 @@ export const TIPS = [
   "Set a daily loss limit in PKR and stop when you reach it.",
   "Use invite rewards only with adults who actually want the app.",
   "Verify withdrawal details on a small test cash-out first.",
-  "Keep the official APK updated so payment screens stay current.",
+  "Keep the current APK from this guide updated so payment screens stay current.",
 ] as const;
 
 export const WHATS_NEW = [
@@ -219,8 +217,8 @@ export const FAQS = [
     a: "Baji321 is an Android real-money gaming APK popular with Pakistani players. It combines Aviator, slots, card tables and mini games with a wallet that supports JazzCash, EasyPaisa and listed crypto channels.",
   },
   {
-    q: "How do I download the official Baji321 APK?",
-    a: "Visit baji321app.com.pk, tap Download Now, allow installation from your browser if Android asks, then open the APK and install. Prefer this site over random renamed files.",
+    q: "How do I download the Baji321 APK?",
+    a: "Visit baji321app.com.pk, tap Download Now, allow installation from your browser if Android asks, then open the APK and install. Prefer this independent guide over random renamed files.",
   },
   {
     q: "Can I earn real money on Baji321?",
@@ -228,7 +226,7 @@ export const FAQS = [
   },
   {
     q: "Is Baji321 safe for Pakistani users?",
-    a: "Use the official APK, protect your OTP and password, set a withdrawal password, and verify receiving accounts before large cash-outs. Safety also depends on responsible play and checking local rules that apply to you.",
+    a: "Install the current APK from this guide, protect your OTP and password, set a withdrawal password, and verify receiving accounts before large cash-outs. Safety also depends on responsible play and checking local rules that apply to you.",
   },
   {
     q: "Which payment methods work for deposits?",
@@ -252,7 +250,7 @@ export const FAQS = [
   },
   {
     q: "Is Baji321 available on iPhone?",
-    a: "This guide focuses on the Android APK used by most Pakistani download searches. Check official channels for any iOS or mobile-web option before assuming iPhone support.",
+    a: "This independent guide focuses on the Android APK used by most Pakistani download searches. Check current in-app or mobile-web options before assuming iPhone support.",
   },
 ] as const;
 

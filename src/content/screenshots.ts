@@ -247,8 +247,8 @@ export const SCREENSHOT_LIBRARY: AppScreenshot[] = [
   {
     id: "official-logo",
     src: "/baji321app-game-official-logo.webp",
-    alt: "Baji321 official square logo",
-    title: "Official Logo",
+    alt: "Baji321 square app logo",
+    title: "Baji321 Logo",
     width: 512,
     height: 512,
     category: "brand",

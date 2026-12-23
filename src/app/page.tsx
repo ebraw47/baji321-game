@@ -58,7 +58,7 @@ export const metadata: Metadata = {
         url: "https://baji321app.com.pk/baji321app-game-official-logo.webp",
         width: 512,
         height: 512,
-        alt: "Baji321 official app icon for Pakistan Android download",
+        alt: "Baji321 app icon for Pakistan Android download",
       },
       {
         url: "https://baji321app.com.pk/feature/og-image.webp",
@@ -152,7 +152,7 @@ export default function Home() {
           height: 512,
           name: "Baji321",
           description:
-            "Official Baji321 app icon used across the Pakistan APK guide.",
+            "Baji321 app icon used across the independent Pakistan APK guide.",
           ...imageObjectLicensing,
         },
       },
@@ -187,12 +187,6 @@ export default function Home() {
           price: "0",
           priceCurrency: "PKR",
         },
-        aggregateRating: {
-          "@type": "AggregateRating",
-          ratingValue: "4.5",
-          bestRating: "5",
-          ratingCount: "200000",
-        },
         downloadUrl: DOWNLOAD_URL,
         softwareVersion: "V1.1",
         fileSize: "~7MB",
@@ -220,7 +214,7 @@ export default function Home() {
         "@type": "HowTo",
         name: "How to download and install Baji321 APK on Android",
         description:
-          "Step-by-step guide to download the official Baji321 APK in Pakistan and install it safely.",
+          "Independent step-by-step guide to download the current Baji321 APK in Pakistan and install it safely.",
         step: DOWNLOAD_STEPS.map((text, index) => ({
           "@type": "HowToStep",
           position: index + 1,
@@ -290,14 +284,14 @@ export default function Home() {
               style={{ minHeight: "110px" }}
             >
               <div className="glass-card p-5 rounded-2xl text-center flex-1 max-w-[160px]">
-                <div className="text-white text-2xl font-bold mb-1">400K+</div>
-                <div className="text-gray-300 text-sm">Downloads</div>
+                <div className="text-white text-2xl font-bold mb-1">V1.1</div>
+                <div className="text-gray-300 text-sm">Current Version</div>
               </div>
               <div className="glass-card p-5 rounded-2xl text-center flex-1 max-w-[160px]">
                 <div className="text-[#ffd84a] text-2xl font-bold mb-1">
-                  4.5★
+                  6.0+
                 </div>
-                <div className="text-gray-300 text-sm">150K+ Ratings</div>
+                <div className="text-gray-300 text-sm">Android</div>
               </div>
               <div className="glass-card p-5 rounded-2xl text-center flex-1 max-w-[160px]">
                 <div className="text-white text-2xl font-bold mb-1">~7MB</div>
@@ -318,7 +312,7 @@ export default function Home() {
             <meta itemProp="name" content="Baji321" />
             <meta
               itemProp="description"
-              content="Baji321 official logo for the Pakistan Android APK download guide."
+              content="Baji321 logo for the independent Pakistan Android APK download guide."
             />
             <meta
               itemProp="url"
@@ -326,7 +320,7 @@ export default function Home() {
             />
             <Image
               src="/baji321app-game-official-logo.webp"
-              alt="Baji321 official logo with gold mark on green"
+              alt="Baji321 logo with gold mark on green"
               title="Baji321 – Download APK for Android in Pakistan"
               width={420}
               height={420}
@@ -338,7 +332,7 @@ export default function Home() {
               itemProp="image"
             />
             <figcaption className="sr-only">
-              Baji321 official logo used on baji321app.com.pk
+              Baji321 logo used on the independent baji321app.com.pk guide
             </figcaption>
           </figure>
         </div>
@@ -593,7 +587,7 @@ export default function Home() {
       <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
           <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">
-            How to Download the Official Baji321 APK
+            How to Download the Baji321 APK
           </h2>
           <ol className="list-decimal pl-5 space-y-3 text-gray-300 mb-8">
             {DOWNLOAD_STEPS.map((step) => (
@@ -899,7 +893,7 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-[1.2fr_0.8fr] gap-8 items-start">
             <div>
               <p className="text-gray-300 leading-relaxed mb-4">
-                Download only from this site’s official button, protect OTPs, and
+                Download only from this guide’s button, protect OTPs, and
                 avoid sharing passwords in chats. Set a withdrawal password when
                 offered, and review receiving-account details with a small test
                 cash-out before sending larger amounts. Real-money apps always
@@ -1092,8 +1086,9 @@ export default function Home() {
             <p className="text-gray-300">
               Baji321 stands out when you want one Android APK with a mixed
               lobby, local wallet support and active promo tools. Use the
-              official download, finish account security steps, start with a
-              controlled deposit, and lean on the dedicated deposit, withdraw and
+              download button on this independent guide, finish account
+              security steps, start with a controlled deposit, and lean on the
+              dedicated deposit, withdraw and
               safety guides when you need detail. Play for entertainment first,
               keep limits clear, and Baji321 becomes a clearer, more practical
               option than thin competitor pages that skip real wallet guidance.

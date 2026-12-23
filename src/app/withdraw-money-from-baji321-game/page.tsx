@@ -283,7 +283,7 @@ export default function WithdrawMoneyPage() {
                   <svg className="w-6 h-6 text-accent mr-3 flex-shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20">
                     <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
                   </svg>
-                  <span className="text-lg text-gray-300">Update the APK from the official source so withdrawal screens match current limits.</span>
+                  <span className="text-lg text-gray-300">Update the APK from this independent guide so withdrawal screens match current limits.</span>
                 </li>
                 <li className="flex items-start">
                   <svg className="w-6 h-6 text-accent mr-3 flex-shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20">
@@ -312,7 +312,7 @@ export default function WithdrawMoneyPage() {
                 Successful cash-outs confirm that your bound wallet or bank details are correct—save that method for future requests. Remember that promo balances may carry wagering rules before they become withdrawable, and gameplay results vary so not every session ends with a payout.
               </p>
               <p className="text-lg text-gray-300 leading-relaxed">
-                Keep transaction history handy for tax or personal records, and never share OTP codes with anyone posing as an agent or support rep outside the official in-app help paths.
+                Keep transaction history handy for tax or personal records, and never share OTP codes with anyone posing as an agent or support rep outside the in-app help paths.
               </p>
             </div>
           </div>
@@ -400,7 +400,7 @@ export default function WithdrawMoneyPage() {
               Need the App on Your Phone?
             </h2>
             <p className="text-lg text-gray-300 mb-8">
-              Install the official APK, fund your wallet, and cash out through familiar Pakistani payment paths.
+              Install the current APK, fund your wallet, and cash out through familiar Pakistani payment paths.
             </p>
             <Link
               href={DOWNLOAD_URL}

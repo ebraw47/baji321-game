@@ -33,7 +33,7 @@ export const metadata: Metadata = {
         url: "https://baji321app.com.pk/baji321-game-logo.webp",
         width: 350,
         height: 350,
-        alt: "Baji321 official logo used by the independent APK guide",
+        alt: "Baji321 logo used by the independent APK guide",
       }
     ],
   },
@@ -63,7 +63,7 @@ export default function AboutPage() {
                   <div className="relative w-[200px] h-[200px] sm:w-[240px] sm:h-[240px] md:w-[300px] md:h-[300px] mx-auto md:mx-0 rounded-lg overflow-hidden glass-card">
                     <Image 
                       src="/baji321-game-logo.webp" 
-                      alt="Baji321 official logo with gold dice"
+                      alt="Baji321 logo with gold dice"
                       title="About the Baji321 APK guide"
                       width={350}
                       height={350}
@@ -77,10 +77,10 @@ export default function AboutPage() {
               <div className="md:w-2/3 md:pl-4 lg:pl-6">
                 <div className="prose prose-lg max-w-none">
                   <p className="text-lg text-gray-300 leading-relaxed mb-6">
-                    <Link href="/" className="text-accent hover:underline font-semibold">baji321app.com.pk</Link> is an independent guide site for the <Link href="/" className="text-accent hover:underline font-semibold">Baji321</Link> Android APK used by Pakistani players. We publish download steps, JazzCash and EasyPaisa wallet guides, promo explainers and safety tips—not the app developer itself. <a href={DOWNLOAD_URL} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">Download the official APK</a> when you are ready to install on your phone or emulator.
+                    <Link href="/" className="text-accent hover:underline font-semibold">baji321app.com.pk</Link> is an independent guide site for the <Link href="/" className="text-accent hover:underline font-semibold">Baji321</Link> Android APK used by Pakistani players. We publish download steps, JazzCash and EasyPaisa wallet guides, promo explainers and safety tips—not the app developer itself. <a href={DOWNLOAD_URL} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">Download the current APK</a> when you are ready to install on your phone or emulator.
                   </p>
                   <p className="text-lg text-gray-300 leading-relaxed">
-                    Our pages focus on practical how-to content: the official V1.1 (~7MB) download path, JazzCash and EasyPaisa deposits, USDT or crypto transfer screens where listed, invite chests and lucky-draw promos, withdrawal passwords and receiving-account binding—and responsible-play reminders because real-money balances can go down as well as up.
+                    Our pages focus on practical how-to content: the current V1.1 (~7MB) download path, JazzCash and EasyPaisa deposits, USDT or crypto transfer screens where listed, invite chests and lucky-draw promos, withdrawal passwords and receiving-account binding—and responsible-play reminders because real-money balances can go down as well as up.
                   </p>
                 </div>
               </div>

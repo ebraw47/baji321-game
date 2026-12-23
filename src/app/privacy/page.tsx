@@ -66,7 +66,7 @@ export default function PrivacyPolicyPage() {
               </p>
                 <ul className="list-disc pl-6 space-y-2 text-gray-300">
                   <li>Pages read on baji321app.com.pk (download, deposit, withdraw, blog)</li>
-                  <li>Referral link clicks to the official download offer</li>
+                  <li>Referral link clicks to the current download offer</li>
                   <li>Device and browser type for basic site performance</li>
                   <li>Cookie preferences where applicable</li>
                   <li>When you use the installed Baji321 app, it may separately log Aviator, slots, cards, mini games, JazzCash, EasyPaisa, USDT or crypto deposits, invite chests, lucky draw entries and withdrawal activity—that processing is outside this website policy</li>

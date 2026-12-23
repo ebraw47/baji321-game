@@ -380,7 +380,7 @@ export default function DepositMoneyPage() {
                   Is it safe to add PKR through the app?
                 </h3>
                 <p className="text-gray-300 leading-relaxed">
-                  Deposits go through familiar local wallet flows when you use the official APK and your own accounts. Protect OTPs and passwords, and only play with money you can afford to lose.
+                  Deposits go through familiar local wallet flows when you use the current APK and your own accounts. Protect OTPs and passwords, and only play with money you can afford to lose.
                 </p>
               </div>
             </div>
@@ -395,7 +395,7 @@ export default function DepositMoneyPage() {
               Ready to Fund Your Wallet?
             </h2>
             <p className="text-lg text-gray-300 mb-8">
-              Install the official APK, complete a quick top-up, and explore the lobby at your own pace.
+              Install the current APK, complete a quick top-up, and explore the lobby at your own pace.
             </p>
             <Link
               href={DOWNLOAD_URL}
@@ -477,7 +477,7 @@ export default function DepositMoneyPage() {
                   { "@type": "Question", "name": "Which wallets can I use to fund Baji321?", "acceptedAnswer": { "@type": "Answer", "text": "Most Pakistani accounts see JazzCash and EasyPaisa plus online wallet methods; some profiles also list USDT or crypto transfer when enabled in the Deposit screen." } },
                   { "@type": "Question", "name": "Can I deposit with USDT or crypto?", "acceptedAnswer": { "@type": "Answer", "text": "When the crypto transfer option appears, verify token, network and address in the live app before sending, then wait for the PKR balance to refresh." } },
                   { "@type": "Question", "name": "Why did my deposit not show up?", "acceptedAnswer": { "@type": "Answer", "text": "Verify the payer number, confirm approval inside your wallet app, and check your network. Contact in-app support with your reference if the balance stays unchanged." } },
-                  { "@type": "Question", "name": "Is it safe to add PKR through the app?", "acceptedAnswer": { "@type": "Answer", "text": "Use the official APK and your own wallet accounts, protect OTPs and passwords, and only deposit money you can afford to lose." } }
+                  { "@type": "Question", "name": "Is it safe to add PKR through the app?", "acceptedAnswer": { "@type": "Answer", "text": "Use the current APK and your own wallet accounts, protect OTPs and passwords, and only deposit money you can afford to lose." } }
                 ]
               }
             ]

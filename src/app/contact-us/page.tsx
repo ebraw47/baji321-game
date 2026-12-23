@@ -83,7 +83,7 @@ export default function Contact() {
                 </svg>
               </div>
               <h3 className="text-xl font-bold mb-2 text-white">Download & Install</h3>
-              <p className="text-gray-400 mb-4">Official V1.1 APK steps for Pakistan</p>
+              <p className="text-gray-400 mb-4">Independent V1.1 APK steps for Pakistan</p>
               <Link href="/download-baji321-game" className="text-accent hover:text-accent font-semibold">
                 Download Guide →
               </Link>

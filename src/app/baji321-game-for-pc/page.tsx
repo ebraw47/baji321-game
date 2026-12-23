@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Play Baji321 on PC with Android Emulator',
-    description: 'Install the official Baji321 APK on Windows through BlueStacks, LDPlayer or Nox and play on a larger screen.',
+    description: 'Install the current Baji321 APK on Windows through BlueStacks, LDPlayer or Nox and play on a larger screen.',
     url: "https://baji321app.com.pk/baji321-game-for-pc",
     siteName: "Baji321",
     locale: "en_US",
@@ -51,7 +51,7 @@ export default function ThreeRRGameForPCPage() {
     "@context": "https://schema.org",
     "@type": "TechArticle",
     "headline": "Play Baji321 on PC with Android Emulator",
-    "description": "Guide to run the official Baji321 APK on Windows using Android emulators, including setup steps, specs and emulator picks for Pakistani players.",
+    "description": "Guide to run the current Baji321 APK on Windows using Android emulators, including setup steps, specs and emulator picks for Pakistani players.",
     "image": {
       "@type": "ImageObject",
       "url": "https://baji321app.com.pk/baji321-game-pakistan.webp",
@@ -121,10 +121,10 @@ export default function ThreeRRGameForPCPage() {
             <span className="text-white">Windows Setup Guide</span>
           </h1>
           <h2 className="text-2xl md:text-3xl font-semibold text-gray-300 mb-6">
-            Run the official APK through an Android emulator
+            Run the current APK through an Android emulator
           </h2>
           <p className="text-lg text-gray-300 leading-relaxed max-w-4xl mx-auto">
-            <Link href="/" className="text-accent hover:underline font-semibold">Baji321</Link> ships as an Android APK (V1.1, ~7MB), not a native Windows installer. Pakistani players who prefer a monitor, mouse or longer Aviator and slots sessions can load the official file inside BlueStacks, LDPlayer or Nox and see the same Hot lobby, Promo lucky draws, invite chests and JazzCash, EasyPaisa or USDT deposit screens. <a href={DOWNLOAD_URL} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">Download the APK</a> from baji321app.com.pk first, then follow the emulator steps below.
+            <Link href="/" className="text-accent hover:underline font-semibold">Baji321</Link> ships as an Android APK (V1.1, ~7MB), not a native Windows installer. Pakistani players who prefer a monitor, mouse or longer Aviator and slots sessions can load the current file inside BlueStacks, LDPlayer or Nox and see the same Hot lobby, Promo lucky draws, invite chests and JazzCash, EasyPaisa or USDT deposit screens. <a href={DOWNLOAD_URL} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">Download the APK</a> from this independent guide first, then follow the emulator steps below.
           </p>
         </div>
 
@@ -227,11 +227,11 @@ export default function ThreeRRGameForPCPage() {
       <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
           <h2 className="text-3xl font-bold mb-8 text-[#ffd84a]">Set Up Baji321 on Windows Step by Step</h2>
-          <p className="text-gray-300 mb-6">Use this sequence after you download the official APK from baji321app.com.pk:</p>
+          <p className="text-gray-300 mb-6">Use this sequence after you download the current APK from baji321app.com.pk:</p>
           
           <div className="space-y-4">
             <div className="glass-card rounded-lg p-6 border-l-4 border-[#ffd84a]">
-              <h3 className="text-lg font-bold text-white mb-2">Step 1: Grab the official APK</h3>
+              <h3 className="text-lg font-bold text-white mb-2">Step 1: Grab the current APK</h3>
               <p className="text-gray-300">Visit <Link href="/download-baji321-game" className="text-[#e8a317] hover:underline">baji321app.com.pk/download-baji321-game</Link> and save the current V1.1 file to your PC downloads folder.</p>
             </div>
 
@@ -277,7 +277,7 @@ export default function ThreeRRGameForPCPage() {
       <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
           <h2 className="text-3xl font-bold mb-8 text-[#ffd84a]">Emulator Picks for Baji321</h2>
-          <p className="text-gray-300 mb-8">Any of these Android layers can run the official APK—choose based on your PC specs:</p>
+          <p className="text-gray-300 mb-8">Any of these Android layers can run the current Baji321 APK—choose based on your PC specs:</p>
           
           <div className="space-y-6">
             <div className="glass-card p-6 rounded-lg">
@@ -402,7 +402,7 @@ export default function ThreeRRGameForPCPage() {
         <div className="bg-secondary rounded-xl p-8">
           <h2 className="text-3xl font-bold mb-6 text-[#ffd84a]">Final Notes for Desktop Users</h2>
           <p className="text-gray-300 leading-relaxed">
-            Emulator setup takes a few extra minutes, but once Baji321 is installed you get the same promo tabs, invite tools and withdrawal screens as on Android. Treat PC play as a convenience layer—not a guarantee of better results—and keep the APK updated from the official download page so payment routes stay current for Pakistani wallets.
+            Emulator setup takes a few extra minutes, but once Baji321 is installed you get the same promo tabs, invite tools and withdrawal screens as on Android. Treat PC play as a convenience layer—not a guarantee of better results—and keep the APK updated from this independent download guide so payment routes stay current for Pakistani wallets.
           </p>
         </div>
       </section>
@@ -421,7 +421,7 @@ export default function ThreeRRGameForPCPage() {
                 </span>
               </summary>
               <div className="p-4 pt-0 text-gray-300">
-                Yes, when you download BlueStacks, LDPlayer or Nox from their official websites and pair them with the official Baji321 APK from baji321app.com.pk. Avoid bundled installers from random download portals.
+                Yes, when you download BlueStacks, LDPlayer or Nox from their official websites and pair them with the current Baji321 APK from baji321app.com.pk. Avoid bundled installers from random download portals.
               </div>
             </details>
 
@@ -462,7 +462,7 @@ export default function ThreeRRGameForPCPage() {
             Start on PC Today
           </h2>
           <p className="text-xl text-white mb-8 opacity-90">
-            Download the official APK, load it in your emulator, and explore the lobby on a bigger screen.
+            Download the current APK, load it in your emulator, and explore the lobby on a bigger screen.
           </p>
           <a 
             href={DOWNLOAD_URL}

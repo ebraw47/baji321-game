@@ -37,7 +37,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL("https://baji321app.com.pk"),
   title: {
-    default: "Baji321 Game APK Download Pakistan 2026 | Official Guide",
+    default: "Baji321 Game APK Download Pakistan 2026 | Independent Guide",
     template: "%s | Baji321",
   },
   description:
@@ -92,7 +92,7 @@ export const metadata: Metadata = {
     canonical: "https://baji321app.com.pk",
   },
   openGraph: {
-    title: "Baji321 Game APK Download Pakistan 2026 | Official Guide",
+    title: "Baji321 Game APK Download Pakistan 2026 | Independent Guide",
     description:
       "Download Baji321 for Android in Pakistan. Aviator, slots, cards, JazzCash & EasyPaisa, USDT options, bonuses and withdrawals — guided on baji321app.com.pk.",
     url: "https://baji321app.com.pk",
@@ -116,7 +116,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Baji321 Game APK Download Pakistan 2026 | Official Guide",
+    title: "Baji321 Game APK Download Pakistan 2026 | Independent Guide",
     description:
       "Download Baji321 for Android in Pakistan. Aviator, slots, cards, JazzCash & EasyPaisa, USDT options, bonuses and withdrawals.",
     creator: "@baji321",

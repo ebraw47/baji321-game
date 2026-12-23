@@ -9,7 +9,7 @@ const PAGE_URL = "https://baji321app.com.pk/baji321-register";
 export const metadata: Metadata = {
   title: "Baji321 Register Pakistan 2026 | Create Account with Mobile OTP",
   description:
-    "Register a Baji321 account in Pakistan with a +92 mobile number, OTP check, and a unique password. Follow the official signup steps before you deposit.",
+    "Register a Baji321 account in Pakistan with a +92 mobile number, OTP check, and a unique password. Follow the independent signup steps before you deposit.",
   keywords: [
     "Baji321 register",
     "Baji321 registration",

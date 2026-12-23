@@ -49,7 +49,14 @@ const corePages: SitemapPage[] = [
     lastModified: LAST_MODIFIED,
     changeFrequency: "weekly",
     priority: 0.9,
-    images: shotImages("home-lobby", "login", "register", "support"),
+    images: shotImages(
+      "home-lobby",
+      "login",
+      "register",
+      "registration-success",
+      "support",
+      "withdraw-password",
+    ),
   },
   {
     path: "/baji321-register",

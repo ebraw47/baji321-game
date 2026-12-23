@@ -113,7 +113,7 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "baji321-apk-download-install-guide",
     title: "How to Download and Install Baji321 APK on Android",
     description:
-      "Step-by-step Baji321 APK download and install guide for Pakistan: official source, unknown apps permission, update tips, and clone APK warnings.",
+      "Step-by-step Baji321 APK download and install guide for Pakistan: trusted download path, unknown apps permission, update tips, and clone APK warnings.",
     category: "Download Guide",
     readTime: "7 min read",
     published: "2026-12-12",
@@ -175,7 +175,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "PC users and iPhone notes",
         paragraphs: [
-          "Most Pakistani searchers need the Android APK. If you want a larger screen, a Windows Android emulator can run the same package—see the PC emulator option on this site. iPhone users should verify any official mobile-web path before assuming App Store support, because Baji321 guides here focus on Android.",
+          "Most Pakistani searchers need the Android APK. If you want a larger screen, a Windows Android emulator can run the same package—see the PC emulator option on this site. iPhone users should verify any mobile-web path before assuming App Store support, because Baji321 guides here focus on Android.",
         ],
       },
     ],
@@ -337,7 +337,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Warning signs to take seriously",
         paragraphs: [
-          "Pause immediately when a person asks for an extra payment to release funds, requests remote access to your phone, or pressures you to act before an artificial deadline. Keep communication in official channels and preserve evidence of unusual requests.",
+          "Pause immediately when a person asks for an extra payment to release funds, requests remote access to your phone, or pressures you to act before an artificial deadline. Keep communication in the in-app help paths and preserve evidence of unusual requests.",
         ],
         bullets: [
           "Requests for password, OTP, or wallet PIN",
